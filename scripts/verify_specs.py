@@ -424,6 +424,44 @@ def main() -> int:
     }
     assert listed_snake == expected_snake, (listed_snake, expected_snake)
 
+    # Requests must conform to GenerateContentRequest too: the live API
+    # tolerates drift such as a lowercase thinkingLevel, which would otherwise
+    # hide a request that departs from the bundled spec. The model is bound
+    # by the URL path, so it is injected for validation only.
+    google_config = ComplianceConfig(
+        base_url="http://x", api_key="k", model="test-model"
+    )
+    google_covered: list[str] = []
+    for tc in get_tests("google_generate"):
+        if tc.streaming or 200 not in tc.expected_statuses:
+            continue
+        if tc.category == TestCategory.ERROR_HANDLING:
+            continue
+        google_covered.append(tc.id)
+        request = {"model": "models/test-model", **tc.build_request(google_config)}
+        errors = google_generate.validate(request, "GenerateContentRequest")
+        assert errors == [], (tc.id, errors[:3])
+    assert len(google_covered) >= 5, google_covered
+    thinking = next(
+        tc for tc in get_tests("google_generate") if tc.id == "google-thinking"
+    )
+    thinking_level = thinking.build_request(google_config)["generationConfig"][
+        "thinkingConfig"
+    ]["thinkingLevel"]
+    raw_google = json.loads((SPECS_DIR / "google_generate.json").read_text())
+    levels = raw_google["components"]["schemas"]["ThinkingConfig"]["properties"][
+        "thinkingLevel"
+    ]["enum"]
+    assert thinking_level in levels, (thinking_level, levels)
+    bad = {
+        "model": "m",
+        "contents": [],
+        "generationConfig": {"thinkingConfig": {"thinkingLevel": "low"}},
+    }
+    assert google_generate.validate(bad, "GenerateContentRequest"), (
+        "lowercase thinkingLevel must be rejected by the bundled spec"
+    )
+
     # Every shipped success-path test must carry the response schema.
     for tc in get_tests("google_generate"):
         if 200 in tc.expected_statuses and not tc.streaming:

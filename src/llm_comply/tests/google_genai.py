@@ -369,7 +369,7 @@ GOOGLE_GENAI_TESTS: list[TestCase] = [
             ],
             "generationConfig": {
                 "thinkingConfig": {
-                    "thinkingLevel": "low",
+                    "thinkingLevel": "LOW",
                     "includeThoughts": True,
                 }
             },

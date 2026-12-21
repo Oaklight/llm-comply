@@ -19,68 +19,68 @@
       "validation": "schema",
       "spec_version": "2.3.0",
       "openapi_version": "3.1.0",
-      "schema_count": 357,
+      "schema_count": 465,
       "path_count": 6,
-      "size_bytes": 358024,
-      "sha256": "415d90b64d7f0326342063bc87817e173d22b5f4883234dfba418a682db61708",
+      "size_bytes": 414881,
+      "sha256": "a000d10d993dcd7ffe62c3cf7cd76313843458c97b7db5c4455e52fa3e68cd24",
       "source_type": "upstream",
       "source_url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.json",
       "note": "Extracted from the full OpenAI OpenAPI document; Responses API subset",
-      "refreshed_at": "2026-10-21"
+      "refreshed_at": "2026-12-21"
     },
     "chat_completions": {
       "bundled_file": "openai_chat.json",
       "validation": "schema",
       "spec_version": "2.3.0",
       "openapi_version": "3.1.0",
-      "schema_count": 2094,
-      "path_count": 230,
-      "size_bytes": 4862605,
-      "sha256": "509313d6d024f2fabf27e61e86460dcfef9ab5f5b6d1443bd0c4ae8962a9450e",
+      "schema_count": 2675,
+      "path_count": 272,
+      "size_bytes": 5641097,
+      "sha256": "9226755ebfe8f83fc7b61268738cf3a255243612cd0976f694238d1738a695aa",
       "source_type": "upstream",
       "source_url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.json",
-      "refreshed_at": "2026-10-21"
+      "refreshed_at": "2026-12-21"
     },
     "messages": {
       "bundled_file": "anthropic.json",
       "validation": "schema",
       "spec_version": "unknown",
       "openapi_version": "3.1.0",
-      "schema_count": 2008,
-      "path_count": 224,
-      "size_bytes": 3643619,
-      "sha256": "94c83daca660f046edcaf5cef8d45f27558d69db9933c45edc80f5b2e4532c31",
+      "schema_count": 2846,
+      "path_count": 329,
+      "size_bytes": 4870692,
+      "sha256": "09db1141c7385dca5426a6304d4ea0a6edd540a6285478450d2bc232d0f54467",
       "source_type": "upstream",
       "source_url": "https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/scripts/mock-spec.json.gz",
-      "refreshed_at": "2026-10-21"
+      "refreshed_at": "2026-12-21"
     },
     "google_generate": {
       "bundled_file": "google_generate.json",
       "validation": "schema",
       "spec_version": "v1beta",
       "openapi_version": "3.0.3",
-      "schema_count": 252,
+      "schema_count": 284,
       "path_count": 71,
-      "size_bytes": 482418,
-      "sha256": "c8ee71bf092737fc2495c0042a6163dacafa41c718a7fb641eecd65074574c99",
+      "size_bytes": 544555,
+      "sha256": "1b5ec1f6a18c027301cc82c158609e201bdc0ab024c7972116919f0cf7a18b71",
       "source_type": "upstream",
       "source_url": "https://generativelanguage.googleapis.com/$discovery/OPENAPI3_0?version=v1beta",
       "note": "Bundled from Google's OpenAPI discovery document; responses validate against GenerateContentResponse",
-      "refreshed_at": "2026-10-21"
+      "refreshed_at": "2026-12-21"
     },
     "google_interactions": {
       "bundled_file": "google_interactions.json",
       "validation": "semantic",
       "spec_version": "v1beta",
       "openapi_version": "3.0.3",
-      "schema_count": 213,
-      "path_count": 20,
-      "size_bytes": 498605,
-      "sha256": "e99222a8d099cfe89df9a1b6ffddb358bb83e922670e75ad36e464cb6b46e77f",
+      "schema_count": 221,
+      "path_count": 23,
+      "size_bytes": 629554,
+      "sha256": "587623a2c6d1e84489a1aa2f435adc9ec0e2f6633f87e6b693d6a7a701b96328",
       "source_type": "upstream",
       "source_url": "https://ai.google.dev/static/api/interactions.openapi.json",
       "note": "Bundled from Google's Interactions OpenAPI spec; runtime validation is semantic",
-      "refreshed_at": "2026-10-21"
+      "refreshed_at": "2026-12-21"
     }
   }
 }

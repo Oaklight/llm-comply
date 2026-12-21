@@ -16,6 +16,10 @@ from llm_comply._vendor.sse import EventSource
 from .config import ComplianceConfig
 from .schema import TERMINAL_EVENTS
 
+# Bound on a buffered (non-streaming) response body, so a misbehaving
+# gateway cannot exhaust memory.
+MAX_RESPONSE_BYTES = 64 * 1024 * 1024
+
 _client: Client | None = None
 
 
@@ -79,7 +83,13 @@ def _standard_request(
     body: dict[str, Any],
     timeout: float,
 ) -> tuple[int, Any, None]:
-    raw = _get_client().post(url, json=body, headers=headers, timeout=timeout)
+    raw = _get_client().post(
+        url,
+        json=body,
+        headers=headers,
+        timeout=timeout,
+        max_response_size=MAX_RESPONSE_BYTES,
+    )
     assert isinstance(raw, Response)
     try:
         data = raw.json()

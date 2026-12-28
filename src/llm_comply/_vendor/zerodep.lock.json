@@ -1,34 +1,34 @@
 {
-  "generated_by": "zerodep 2026.12.18",
+  "generated_by": "zerodep 2026.12.24",
   "lock_version": 1,
   "modules": {
     "httpclient": {
       "files": {
-        "httpclient.py": "cf32ef215821dd58fa881d806debe0a3a21db64230ece060bf180b2dc0b37145"
+        "httpclient.py": "e01907f2a6c161dfe554e0a4ffafcab9dcd800e3167cfe5cfd8d7c39993be39e"
       },
       "requested": true,
-      "upstream_hash": "d4717a888cfc2ffd9f047308888146e7fd5f49bb5505bfc42ca28baf5431d538",
-      "version": "0.8.3"
+      "upstream_hash": "3c0090f45870879ed7b5eeeb0e554cc28d13d7819b607a27d41e1cb6ce3da325",
+      "version": "0.9.0"
     },
     "httpserver": {
       "files": {
-        "httpserver.py": "9564fe44ccdc78071acb90517ae401836e60c13a56c52b2c39335c7183c61bb2"
+        "httpserver.py": "9ec6617539e4acb19d30e272c25e49a902f3242896590473210c2f6f1cac02f3"
       },
       "requested": true,
-      "upstream_hash": "451322d0d99049354bfa958d2cbbbb568624af8698ef8bbc461fe2589e90c4db",
-      "version": "0.9.1"
+      "upstream_hash": "652e4f91cb61589bfe0bacd639ab08fff9309d1883dc03463e3be8f538ad7096",
+      "version": "0.10.2"
     },
     "sse": {
       "files": {
-        "sse.py": "7f65b5746dd6322558025538139283372a3cbf255b6e941c5be74598bfed7021"
+        "sse.py": "a70f0e056693d30e5f3829153766cd8489a76ef84177130b8892626f8c4cf7d9"
       },
       "requested": true,
-      "upstream_hash": "e2ce1fac23e3ed473c4496ffc2352ca9eb6add9fc8f242808a1b7c16eadd973f",
-      "version": "0.4.2"
+      "upstream_hash": "2a97c60ee1a471803ccb0f6acce6830c5485f4167571b68b26e26ee7f8c6a07c",
+      "version": "0.4.3"
     }
   },
   "source": {
-    "ref": "v2026.12.18",
+    "ref": "v2026.12.25",
     "repo": "Oaklight/zerodep"
   }
 }

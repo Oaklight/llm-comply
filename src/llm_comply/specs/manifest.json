@@ -21,38 +21,38 @@
       "openapi_version": "3.1.0",
       "schema_count": 465,
       "path_count": 6,
-      "size_bytes": 414881,
-      "sha256": "a000d10d993dcd7ffe62c3cf7cd76313843458c97b7db5c4455e52fa3e68cd24",
+      "size_bytes": 414768,
+      "sha256": "189e69605a340ea49ce96787a9e9153b94737d39277b8e0b278bd85691312d89",
       "source_type": "upstream",
       "source_url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.json",
       "note": "Extracted from the full OpenAI OpenAPI document; Responses API subset",
-      "refreshed_at": "2026-12-21"
+      "refreshed_at": "2026-12-28"
     },
     "chat_completions": {
       "bundled_file": "openai_chat.json",
       "validation": "schema",
       "spec_version": "2.3.0",
       "openapi_version": "3.1.0",
-      "schema_count": 2675,
+      "schema_count": 2682,
       "path_count": 272,
-      "size_bytes": 5641097,
-      "sha256": "9226755ebfe8f83fc7b61268738cf3a255243612cd0976f694238d1738a695aa",
+      "size_bytes": 5646222,
+      "sha256": "b615d725c7c9044243f884e3a50c02b34f724b9b956e7e84d447df5f403ea1a3",
       "source_type": "upstream",
       "source_url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.json",
-      "refreshed_at": "2026-12-21"
+      "refreshed_at": "2026-12-28"
     },
     "messages": {
       "bundled_file": "anthropic.json",
       "validation": "schema",
       "spec_version": "unknown",
       "openapi_version": "3.1.0",
-      "schema_count": 2846,
-      "path_count": 329,
-      "size_bytes": 4870692,
-      "sha256": "09db1141c7385dca5426a6304d4ea0a6edd540a6285478450d2bc232d0f54467",
+      "schema_count": 2925,
+      "path_count": 333,
+      "size_bytes": 4706699,
+      "sha256": "eaba596189c7daf09d813ead9fe7f292bbebc4b4da24c934320d79beba28c456",
       "source_type": "upstream",
       "source_url": "https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/scripts/mock-spec.json.gz",
-      "refreshed_at": "2026-12-21"
+      "refreshed_at": "2026-12-28"
     },
     "google_generate": {
       "bundled_file": "google_generate.json",
